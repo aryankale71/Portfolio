@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aryan Anand Kale — Architecture Portfolio</title>
+  <meta
+    name="description"
+    content="Architecture portfolio of Aryan Anand Kale — selected studio works, design thesis, awards, technical skills, and practice experience."
+  />
+
+  <!-- Google Fonts matching the warm editorial architecture monograph aesthetic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Cormorant+SC:wght@300;400;500&family=Jost:wght@200;300;400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 1. STICKY NAVBAR -->
+  <nav id="main-nav" aria-label="Primary Navigation">
+    <a href="#hero" class="nav-logo" id="nav-logo">Aryan Anand <span>Kale</span></a>
+
+    <ul class="nav-links">
+      <li><a href="#identity">About</a></li>
+      <li><a href="#achievements">Awards</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#thesis">Thesis</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+
+    <button
+      type="button"
+      class="nav-toggle"
+      id="nav-toggle"
+      aria-label="Toggle Navigation Menu"
+      aria-expanded="false"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-drawer" id="mobile-drawer">
+    <a href="#identity">About</a>
+    <a href="#achievements">Awards</a>
+    <a href="#projects">Projects</a>
+    <a href="#thesis">Thesis</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- 2. FULL-BLEED HERO -->
+  <header id="hero">
+    <div class="hero-bg" id="hero-bg"></div>
+
+    <div class="hero-name-wrap">
+      <div class="hero-slash" id="hero-eyebrow">Architecture Portfolio</div>
+      <h1 class="hero-name-main">
+        <span class="line" id="hero-line-1">ARYAN ANAND</span>
+        <span class="line" id="hero-line-2">KALE</span>
+      </h1>
+      <div class="hero-name-rule" aria-hidden="true"></div>
+      <p class="hero-discipline" id="hero-discipline">Architect · India</p>
+    </div>
+
+    <a href="#identity" class="hero-scroll" aria-label="Scroll to About section">
+      <span>Scroll</span>
+      <div class="hero-scroll-line"></div>
+    </a>
+  </header>
+
+  <!-- 3. ABOUT / IDENTITY -->
+  <section id="identity">
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div class="photo-accent-line" aria-hidden="true"></div>
+        <div class="photo-frame">
+          <img id="about-photo" src="assets/about-portrait.jpg" alt="Aryan Anand Kale portrait" />
+        </div>
+      </div>
+
+      <div class="about-content reveal">
+        <div class="about-label" id="about-label">About Me</div>
+        <h2 class="about-name" id="about-name">Aryan Anand Kale</h2>
+        <p class="about-tagline" id="about-tagline">B.Arch Graduate &amp; Aspiring Architect</p>
+
+        <blockquote class="about-lead" id="about-lead"></blockquote>
+        <div id="about-bio-wrap"></div>
+        <div class="about-details" id="about-details"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. AWARDS / RECOGNITION -->
+  <section id="achievements">
+    <div class="container-wide">
+      <div class="section-eyebrow">Recognition</div>
+      <h2 class="section-title">Awards &amp; Competitions</h2>
+      <div class="ach-grid" id="ach-grid"></div>
+    </div>
+  </section>
+
+  <!-- 5. PROJECTS ACCORDION -->
+  <section id="projects">
+    <div class="projects-header">
+      <div>
+        <div class="section-eyebrow">Selected Works</div>
+        <h2 class="section-title">Projects</h2>
+      </div>
+      <p class="projects-intro" id="projects-intro"></p>
+    </div>
+
+    <div class="projects-list" id="projects-list"></div>
+
+    <div class="projects-progress">
+      <span id="projects-progress-text">6 PROJECTS · B.ARCH STUDIO 2021–2026</span>
+      <div class="projects-progress-line"></div>
+    </div>
+  </section>
+
+  <!-- 6. DESIGN THESIS -->
+  <section id="thesis">
+    <div class="container-wide">
+      <div class="thesis-header">
+        <div>
+          <div class="section-eyebrow" id="thesis-eyebrow">Thesis Project</div>
+          <h2 class="section-title" id="thesis-title">Design Thesis</h2>
+        </div>
+
+        <div>
+          <p class="thesis-desc" id="thesis-desc"></p>
+          <div class="thesis-meta-row" id="thesis-meta-row"></div>
+        </div>
+      </div>
+
+      <div class="thesis-book-wrap reveal">
+        <div class="book-header-bar">
+          <div class="book-bar-left">
+            <span class="pulse-dot"></span>
+            <span>Thesis Monograph · Aryan Anand Kale</span>
+          </div>
+          <span class="book-bar-right">Architectural Research &amp; Drawings</span>
+        </div>
+
+        <div class="thesis-viewport" id="thesis-viewport"></div>
+
+        <div class="thesis-nav-bar">
+          <span class="thesis-status" id="thesis-status">Plate 01 of 04</span>
+          <div class="thesis-actions">
+            <button type="button" class="btn-outline" id="thesis-fullscreen-btn">
+              ↗ Open Full Screen
+            </button>
+            <button type="button" class="btn-dark" id="thesis-next-btn">Next Page →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. SKILLS & TOOLS -->
+  <section id="skills">
+    <div class="container-wide">
+      <div class="section-eyebrow">Expertise</div>
+      <h2 class="section-title">Skills &amp; Tools</h2>
+      <div class="skills-grid" id="skills-grid"></div>
+    </div>
+  </section>
+
+  <!-- 8. EXPERIENCE & EDUCATION -->
+  <section id="experience">
+    <div class="container-narrow">
+      <div class="section-eyebrow">Journey</div>
+      <h2 class="section-title">Experience &amp; Education</h2>
+
+      <div class="timeline-container">
+        <div>
+          <h3 class="timeline-col-head">◆ Education</h3>
+          <div class="timeline-line" id="education-timeline"></div>
+        </div>
+
+        <div>
+          <h3 class="timeline-col-head">◈ Work Experience</h3>
+          <div class="timeline-line" id="experience-timeline"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. LANGUAGES & INTERESTS -->
+  <section id="extras">
+    <div class="container-wide">
+      <div class="section-eyebrow">Beyond Architecture</div>
+      <h2 class="section-title">Languages &amp; Interests</h2>
+
+      <div class="extras-grid">
+        <div>
+          <h3 class="extras-subhead">Languages</h3>
+          <div class="extras-tags" id="languages-tags"></div>
+        </div>
+
+        <div>
+          <h3 class="extras-subhead">Hobbies &amp; Interests</h3>
+          <div class="extras-tags" id="hobbies-tags"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. CONTACT & FOOTER -->
+  <section id="contact">
+    <div class="contact-inner">
+      <div>
+        <div class="section-eyebrow section-eyebrow--light" id="contact-eyebrow">Get In Touch</div>
+        <h2 class="contact-big" id="contact-heading">Let's Build Something Together</h2>
+        <p class="contact-copy" id="contact-copy"></p>
+
+        <div class="contact-rows">
+          <div class="contact-row">
+            <span class="contact-row-key">Email</span>
+            <span class="contact-row-val" id="contact-email"></span>
+          </div>
+          <div class="contact-row">
+            <span class="contact-row-key">Phone</span>
+            <span class="contact-row-val" id="contact-phone"></span>
+          </div>
+          <div class="contact-row">
+            <span class="contact-row-key">Location</span>
+            <span class="contact-row-val" id="contact-location"></span>
+          </div>
+        </div>
+      </div>
+
+      <form
+        class="contact-form"
+        id="contact-form"
+        name="contact"
+        method="POST"
+        data-netlify="true"
+      >
+        <input type="hidden" name="form-name" value="contact" />
+        <div class="form-field">
+          <label for="form-name">Full Name</label>
+          <input id="form-name" name="name" type="text" placeholder="Your name" required />
+        </div>
+        <div class="form-field">
+          <label for="form-email">Email</label>
+          <input id="form-email" name="email" type="email" placeholder="you@studio.com" required />
+        </div>
+        <div class="form-field">
+          <label for="form-subject">Subject</label>
+          <input
+            id="form-subject"
+            name="subject"
+            type="text"
+            placeholder="Project / Collaboration / Role"
+            required
+          />
+        </div>
+        <div class="form-field">
+          <label for="form-message">Message</label>
+          <textarea
+            id="form-message"
+            name="message"
+            placeholder="Share a brief note about your project or inquiry..."
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn-send">Send Message →</button>
+        <div class="form-feedback" id="form-feedback" role="status"></div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <span class="footer-logo" id="footer-logo">Aryan Anand <span>Kale</span></span>
+    <span class="footer-copy" id="footer-copy">© 2026 · ARCHITECTURE PORTFOLIO</span>
+    <div class="footer-socials" id="footer-socials"></div>
+  </footer>
+
+  <!-- Fullscreen Modal -->
+  <div class="modal-overlay" id="thesis-modal" role="dialog" aria-modal="true" aria-label="Thesis Viewer">
+    <div class="modal-card">
+      <div class="modal-top">
+        <span class="book-bar-left">Thesis Monograph · Full View</span>
+        <button type="button" class="modal-close" id="modal-close-btn">✕ Close</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="portfolio-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
